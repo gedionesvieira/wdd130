@@ -22,23 +22,18 @@ nav {
 }
 
 nav a {
-    display: block;
-    padding: 0.5rem;
-    text-decoration: none;
-    font-size: 1.2rem;
-    font-weight: 700;    
-    color: white;    
+    padding: 20px;     
+    color: white;
+    display: block;    
 }
 
 h1 {
-    color: steelblue;
-    border-bottom: 1px solid steelblue;
+    color: steelblue;    
 }
 
 main img {
-    width: 130px;
-    height: auto;
-    max-width: 840px;    
+    width: 150px;
+    height: auto;     
     border: 1px solid steelblue;
     padding: 2px;
     box-shadow: 0 0 30px gray;
@@ -48,20 +43,20 @@ main img {
 aside {
     width: 20rem;
     position: relative;
-    grid-column: 1/2;
+    /*grid-column: 1/2;
     grid-row: 1/2;
     color: #333;
     margin: 3em;
     border: 1px solid rgb(0 0 0 /0.2);
     padding: 1em;
-    background-color: #eee;
+    background-color: #eee;*/
     text-align: center;
 }
 
 aside h2 {
     position: absolute;
-    top: 585px;
-    left: 120px;
+    top: 20px;
+    left: 75px;
 }
 
 aside img {
@@ -69,18 +64,17 @@ aside img {
     height: auto;
 }
 
-main {
+/*main {
     grid-column: 2/3;
-    margin: 1rem;
+    margin: 1rem;*/
     
 }
 
 p {
-    font-family: Arial, Helvetica, sans-serif;
     padding: 0;
 }
 
-header, footer .grid {
+header, footer {
     max-width: 840px;
     margin: 0 auto;
 }
@@ -93,10 +87,11 @@ footer {
 
 /* Seletores de Classe */
 .caixa {
-    margin: 3em;
+    margin: 1rem;
     border: 1px solid rgb(0 0 0 /0.2);
-    padding: 1em;
+    padding: 1rem;
     background-color: #eee;
+    color: #000;
 }
 
 .identacao {
@@ -107,3 +102,4 @@ footer {
     display: grid;
     align-items: center;
 }
+
