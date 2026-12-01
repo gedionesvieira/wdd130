@@ -10,16 +10,18 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     width: 600px;
     margin: 0 auto;
+    font-style: italic;
+    font-weight: 700;
 }
 
 header h1 {
     text-align: center;
-    margin-bottom: 20px;
+    margin-bottom: 1rem;
 }
 
 main {
     margin: 0 auto;
-    max-width: 400px;
+    max-width: 600px;
     background-color: #dadada;  
     padding: 10px 30px 40px 30px;  
 }
@@ -35,10 +37,29 @@ label {
 
 input, textarea, select, button {
     padding: 5px 10px;
+    border-radius: 5px;
 }
 
 button {
     background-color: #3a3ab8;
     margin-top: 15px;
     color: blanchedalmond;
+    height: 35px;
+    border: 2px solid black;    
+}
+
+input, select {
+    height: 30px;
+}
+
+textarea {
+    height: 100px;
+}
+
+code {
+    background-color: black;
+    color: white;
+    padding: 1rem;
+    width: 200px;
+    margin: 0 auto;
 }
