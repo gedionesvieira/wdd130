@@ -35,7 +35,7 @@ footer {
 /* Títulos */
 h1,
 h2 {
-    font-family: var(--fonte-titulo);
+    /*font-family: var(--fonte-titulo);*/
     color: var(--cor-primaria);
     text-align: center;
     margin-bottom: 20px;
