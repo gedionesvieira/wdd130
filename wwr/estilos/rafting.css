@@ -18,12 +18,6 @@
     box-sizing: border-box;
 }
 
-body {
-    /*font-family: var(--fonte-body);
-    color: var(--cor-destaque1);
-    line-height: 1.6;*/
-}
-
 header,
 main,
 footer {
@@ -35,7 +29,6 @@ footer {
 /* Títulos */
 h1,
 h2 {
-    /*font-family: var(--fonte-titulo);*/
     color: var(--cor-primaria);
     text-align: center;
     margin-bottom: 20px;
@@ -54,26 +47,6 @@ header img {
     width: 100px;
 }
 
-/* Nav com CSS Flex */
-header nav ul {
-    display: flex;
-    justify-content: space-around;
-    list-style: none;
-}
-
-header nav a {
-    text-decoration: none;
-    color: var(--cor-destaque1);
-    font-weight: bold;
-    padding: 10px;
-}
-
-header nav a:hover {
-    color: var(--cor-primaria);
-    background-color: var(--cor-destaque2);
-    border-radius: 5px;
-}
-
 /* Hero Section */
 .hero {
     position: relative;
@@ -83,7 +56,7 @@ header nav a:hover {
 .hero > img {
     width: 100%;
     height: auto;
-    display: block;
+    display: block;    
 }
 
 .hero h1 {
@@ -184,4 +157,45 @@ p,
 section,
 article {
     margin: 16px 0;
+}
+
+/* Seção do Formulário */
+
+form {
+    width: 100%;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 5px 0;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    grid-column: 1 / -1;
+}
+
+button[type="submit"] {
+    background-color: #ccc;
+    color: black;
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    grid-column: 1 / -1;
+}
+
+button[type="submit"]:hover {
+    background-color: #bbb;
 }
