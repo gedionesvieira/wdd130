@@ -72,10 +72,10 @@ header img {
 .hero article {
     display: flex;
     /*align-items: left;*/
-    background-color: rgba(233, 196, 106, 0.8);
+    background-color: transparent;
     padding: 20px;
-    margin-top: -50px;
-    position: relative;
+    bottom: -35px;
+    position: absolute;
     z-index: 1;
 }
 
